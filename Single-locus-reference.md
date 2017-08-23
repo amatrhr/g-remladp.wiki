@@ -1,11 +1,7 @@
----
-title: "Single-locus Reference"
-author: "Charles Laurin"
-date: "August 23, 2017"
-output: github_document
----
-
 # Simulating one locus according to the ideal *G-REMLadp* model
+1. Process
+2. Calling `simulate_oneSNP()`
+3. Example
 
 # Problem 1: Unequal MAF between mothers and fathers
 
