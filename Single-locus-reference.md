@@ -2,6 +2,10 @@
 
 # Simulating one locus: ideal *G-REMLadp* model
 1. Process
+    - Gametes 
+    - Additive coding
+    - Dominance coding
+    - Parent-of-origin coding
 2. Calling `simulate_oneSNP()`
 3. Example
 
