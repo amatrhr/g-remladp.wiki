@@ -1,1 +1,0 @@
-[lrt_sim_HEDOSE.R](https://github.com/amatrhr/g-remladp/blob/master/lrt_sim_HEDOSE_0.6.R)
