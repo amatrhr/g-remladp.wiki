@@ -1,9 +1,9 @@
-# Simulating one locus: the ideal *G-REMLadp* model
+# Simulating one locus: ideal *G-REMLadp* model
 1. Process
 2. Calling `simulate_oneSNP()`
 3. Example
 
-# Problem: Unequal MAF between mothers and fathers
+# Problem: mothers' and fathers' MAF unequal
 1. Rationale and implementation
 2. Example 
 
